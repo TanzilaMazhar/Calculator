@@ -1,0 +1,199 @@
+body {
+    font-family: sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+}
+
+.main {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+.calc {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.Theme {
+    display: flex;
+    font-size: 16px;
+    font-weight: 700;
+    padding-top: 16px;
+}
+
+.fa-brands {
+    margin-left: 20px;
+    margin-top: 15px;
+}
+
+.calculator {
+    justify-content: center;
+    background-color: rgb(39, 38, 57);
+    padding: 40px;
+}
+
+.display {
+    margin-top: 30px;
+}
+
+#result {
+    background-color: rgb(3, 3, 19);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    padding: 50px;
+    font-size: 25px;
+    font-weight: bold;
+    outline: none;
+}
+
+.btn {
+    height: 50px;
+    width: 80px;
+    border-radius: 10px;
+    background-color: white;
+    color: rgb(36, 36, 74);
+    font-size: 20px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 5px;
+    box-shadow: 0px 4px rgb(190, 188, 188);
+    border: none;
+}
+
+.buttons {
+    background-color: rgb(3, 3, 19);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.button {
+    background-color: rgb(3, 3, 19);
+    border-radius: 10px;
+}
+
+#reset {
+    background-color: rgb(93, 93, 145);
+    color: white;
+    height: 60px;
+    width: 180px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+#equal {
+    background-color: rgb(170, 46, 1);
+    color: white;
+    height: 60px;
+    width: 180px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.endbtn {
+    text-align: center;
+    padding-bottom: 30px;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+/* media query for mobile */
+@media (max-width : 572px) {
+    .calc {
+        font-size: 18px;
+    }
+
+    .Theme {
+        font-size: 12px;
+        padding-top: 10px;
+    }
+
+    .fa-brands {
+        margin-top: 13px;
+    }
+
+    .calculator {
+        padding: 20px;
+    }
+
+    #result {
+        padding: 20px;
+        font-size: 20px;
+    }
+
+    .btn {
+        height: 40px;
+        width: 55px;
+        font-size: 16px;
+    }
+
+    .buttons {
+        gap: 12px;
+        padding: 15px;
+    }
+
+    #reset,
+    #equal {
+        height: 45px;
+        width: 110px;
+        font-size: 20px;
+    }
+}
+
+@media (max-width : 358px) {
+    .calc {
+        font-size: 16px;
+    }
+
+    .Theme {
+        font-size: 10px;
+        padding-top: 10px;
+    }
+
+    .fa-brands {
+        margin-top: 10px;
+    }
+
+    .calculator {
+        padding: 20px;
+    }
+
+    #result {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .btn {
+        height: 30px;
+        width: 40px;
+        font-size: 12px;
+    }
+
+    .buttons {
+        gap: 8px;
+        padding: 10px;
+    }
+
+    #reset,
+    #equal {
+        height: 35px;
+        width: 80px;
+        font-size: 15px;
+    }
+
+}
